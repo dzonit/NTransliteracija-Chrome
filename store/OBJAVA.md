@@ -41,7 +41,7 @@
 Продавница тражи адресу на којој пише како додатак поступа са подацима. Имаш два начина:
 
 - Постави фајл `store/privatnost.html` на свој сајт, на пример на `https://ntransliterate.dzoni.net/privatnost.html`.
-- Или, када репозиторијум постане јаван, употреби адресу `https://github.com/JohnnyNT/NTransliteracija-Chrome/blob/main/PRIVATNOST.md`.
+- Или, када репозиторијум постане јаван, употреби адресу `https://github.com/dzonit/NTransliteracija-Chrome/blob/main/PRIVATNOST.md`.
 
 ### 3. Слање пакета
 
@@ -67,7 +67,7 @@
 | Small promo tile | `store/slike/promo-440x280.png` |
 | Marquee promo tile | `store/slike/marquee-1400x560.png` (није обавезна) |
 | Homepage URL | `https://ntransliterate.dzoni.net/` |
-| Support URL | може да остане празно; када репозиторијум буде јаван: `https://github.com/JohnnyNT/NTransliteracija-Chrome/issues` |
+| Support URL | може да остане празно; када репозиторијум буде јаван: `https://github.com/dzonit/NTransliteracija-Chrome/issues` |
 | Mature content | No |
 
 ### 5. Картица Privacy practices
